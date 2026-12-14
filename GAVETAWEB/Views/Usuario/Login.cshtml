@@ -9,11 +9,8 @@
          alt="Gaveta da Sorte">
 </div>
 
+<div class="auth-container login-container">
 
-
-
-<div class="auth-container">
-    
     <div>
         <h2 class="text-center mb-4">Login</h2>
     </div>
@@ -24,18 +21,36 @@
             @TempData["Sucesso"]
         </div>
     }
+
     <form asp-action="Login" method="post">
+
         <div class="mb-3">
-            <label asp-for="Email" class="form-label">E-mail</label>
-            <input asp-for="Email" class="form-control" required />
+            <label asp-for="Email" class="form-label">
+                E-mail
+            </label>
+
+            <input asp-for="Email"
+                   class="form-control"
+                   placeholder="Digite seu e-mail"
+                   required />
         </div>
 
         <div class="mb-3">
-            <label asp-for="Senha" class="form-label">Senha</label>
-            <input asp-for="Senha" class="form-control" type="password" required />
+            <label asp-for="Senha" class="form-label">
+                Senha
+            </label>
+
+            <input asp-for="Senha"
+                   class="form-control"
+                   type="password"
+                   placeholder="Digite sua senha"
+                   required />
         </div>
 
-        <button type="submit" class="btn btn-primary mb-3">ENTRAR</button>
+        <button type="submit"
+                class="btn btn-primary mb-3 w-100">
+            ENTRAR
+        </button>
 
         <div class="text-center">
             <a asp-controller="Usuario" asp-action="Cadastro">
@@ -45,10 +60,12 @@
 
         @if (ViewBag.Mensagem != null)
         {
-            <div class="alert alert-danger mt-3" style="background: transparent; border-color: #ef4444; color: #ef4444;">
+            <div class="alert alert-danger mt-3"
+                 style="background: transparent; border-color: #ef4444; color: #ef4444;">
                 @ViewBag.Mensagem
             </div>
         }
-    </form>
-</div>
 
+    </form>
+
+</div>

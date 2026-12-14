@@ -12,10 +12,10 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 builder.Services.AddControllers();
 
-// Banco de dados
+// Banco de dados local
 builder.Services.AddDbContext<Contexto>(options =>
     options.UseSqlServer(
-        "Server=sql8006.site4now.net;Database=db_ad0f44_gavetaweb;User Id=db_ad0f44_gavetaweb_admin;Password=Gaveta-web123;TrustServerCertificate=True"));
+        "Server=GABRIEL;Database=GAVETAWEB;Trusted_Connection=True;TrustServerCertificate=True"));
 
 // Sessão do site
 builder.Services.AddSession();

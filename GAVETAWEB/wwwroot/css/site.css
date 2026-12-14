@@ -18,24 +18,21 @@ body {
     box-shadow: 0 5px 25px rgba(0, 255, 255, .08);
 }
 
-
 .navbar-brand {
     color: #22d3ee !important;
-    text-shadow: 0 0 10px rgba(34,211,238,.6);
+    text-shadow: 0 0 10px rgba(34, 211, 238, .6);
 }
-
 
 
 /* =========================
    CARDS
 ========================= */
 
-
 .card,
 .auth-container {
-    background: linear-gradient( 145deg, #111827, #0b1225 );
-    border: 1px solid rgba(34,211,238,.25);
-    box-shadow: 0 0 25px rgba(34,211,238,.08), inset 0 0 20px rgba(139,92,246,.05);
+    background: linear-gradient(145deg, #111827, #0b1225);
+    border: 1px solid rgba(34, 211, 238, .25);
+    box-shadow: 0 0 25px rgba(34, 211, 238, .08), inset 0 0 20px rgba(139, 92, 246, .05);
 }
 
 
@@ -43,40 +40,33 @@ body {
    INPUTS
 ========================= */
 
-
 .form-control {
     background: #050816 !important;
     border: 1px solid #334155 !important;
     color: #e0f2fe !important;
 }
 
-
     .form-control:focus {
         border-color: #22d3ee !important;
-        box-shadow: 0 0 15px rgba(34,211,238,.35);
+        box-shadow: 0 0 15px rgba(34, 211, 238, .35);
     }
-
 
 
 /* =========================
    BOTÕES
 ========================= */
 
-
 .btn-primary {
-    background: linear-gradient( 90deg, #06b6d4, #8b5cf6 );
+    background: linear-gradient(90deg, #06b6d4, #8b5cf6);
     border: none;
     color: white;
-    box-shadow: 0 0 15px rgba(34,211,238,.35);
+    box-shadow: 0 0 15px rgba(34, 211, 238, .35);
 }
-
 
     .btn-primary:hover {
         transform: translateY(-2px);
-        box-shadow: 0 0 25px rgba(139,92,246,.6);
+        box-shadow: 0 0 25px rgba(139, 92, 246, .6);
     }
-
-
 
 .btn-secondary {
     background: #1e293b;
@@ -84,118 +74,202 @@ body {
     color: #cbd5e1;
 }
 
-
     .btn-secondary:hover {
         background: #334155;
         color: white;
     }
 
 
-
 /* =========================
    TABELAS
 ========================= */
-
 
 .table {
     background: #0b1225;
     color: #e2e8f0;
 }
 
-
     .table thead {
-        background: linear-gradient( 90deg, #111827, #172554 );
+        background: linear-gradient(90deg, #111827, #172554);
     }
-
 
     .table th {
         color: #22d3ee;
     }
 
-
     .table tbody tr:hover {
-        background: rgba(34,211,238,.08);
+        background: rgba(34, 211, 238, .08);
     }
-
 
 
 /* =========================
    ALERTAS
 ========================= */
 
-
 .alert-danger {
-    background: rgba(239,68,68,.15);
-    border: 1px solid rgba(239,68,68,.4);
+    background: rgba(239, 68, 68, .15);
+    border: 1px solid rgba(239, 68, 68, .4);
     color: #fecaca;
 }
 
-
 .alert-success {
-    background: rgba(34,197,94,.15);
-    border: 1px solid rgba(34,197,94,.4);
+    background: rgba(34, 197, 94, .15);
+    border: 1px solid rgba(34, 197, 94, .4);
     color: #bbf7d0;
 }
-
 
 
 /* =========================
    FOOTER
 ========================= */
 
-
 footer {
     background: #050816;
     border-top: 1px solid #1e293b;
 }
 
+
+/* =========================
+   LOGO DO LOGIN
+========================= */
+
 .login-brand {
     text-align: center;
-    margin-bottom: 20px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+    .login-brand img {
+        width: 220px;
+        max-width: 80%;
+        height: auto;
+        filter: drop-shadow(0 0 15px rgba(34, 211, 238, .5));
+    }
+
+
+/* =========================
+   CAIXA DE LOGIN
+========================= */
+
+.login-container {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto 40px;
+    padding: 35px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: 0 0 30px rgba(34, 211, 238, .12);
 }
 
 
-    .login-brand img {
-        width: 280px;
-        height: auto;
-        filter: drop-shadow(0 0 15px rgba(34,211,238,.5));
+    /* Título do login */
+
+    .login-container h2 {
+        font-size: 28px;
+        font-weight: 600;
     }
+
+
+    /* Campos do login */
+
+    .login-container .form-control {
+        width: 100%;
+        height: 45px;
+        border-radius: 10px;
+        padding: 10px 15px;
+        box-sizing: border-box;
+    }
+
+
+        /* Placeholder dos campos */
+
+        .login-container .form-control::placeholder {
+            color: #64748b;
+            opacity: 1;
+        }
+
+
+    /* Textos acima dos campos */
+
+    .login-container .form-label {
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+
+
+    /* Espaçamento entre os campos */
+
+    .login-container .mb-3 {
+        margin-bottom: 20px !important;
+    }
+
+
+    /* Botão entrar */
+
+    .login-container .btn-primary {
+        width: 100%;
+        height: 45px;
+        border-radius: 10px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+    }
+
+
+    /* Link de cadastro */
+
+    .login-container a {
+        font-size: 14px;
+        text-decoration: none;
+    }
+
+        .login-container a:hover {
+            text-decoration: underline;
+        }
+
+
+/* =========================
+   HOME BANNER
+========================= */
 
 .home-banner {
     text-align: center;
     padding: 40px;
 }
 
-
     .home-banner img {
         width: 250px;
         max-width: 80%;
-        filter: drop-shadow(0 0 25px rgba(139,92,246,.7));
+        filter: drop-shadow(0 0 25px rgba(139, 92, 246, .7));
     }
-
 
     .home-banner h1 {
         margin-top: 20px;
         font-size: 2.2rem;
-        background: linear-gradient( 90deg, #22d3ee, #8b5cf6 );
+        background: linear-gradient(90deg, #22d3ee, #8b5cf6);
         -webkit-background-clip: text;
+        background-clip: text;
         color: transparent;
     }
 
+
+/* =========================
+   HOME CONTENT
+========================= */
+
 .home-content {
-    background: linear-gradient( 145deg, #111827, #0b1225 );
+    background: linear-gradient(145deg, #111827, #0b1225);
     padding: 40px;
     border-radius: 20px;
-    border: 1px solid rgba(34,211,238,.2);
+    border: 1px solid rgba(34, 211, 238, .2);
     min-height: 100%;
 }
 
-
     .home-content h1 {
         color: #22d3ee;
-        text-shadow: 0 0 15px rgba(34,211,238,.5);
-        
-     }
+        text-shadow: 0 0 15px rgba(34, 211, 238, .5);
+    }
+
 
 /* =========================
    COR DOS TEXTOS INTERNOS
@@ -208,12 +282,16 @@ p, label, span, strong,
     color: #e2e8f0;
 }
 
+
 /* Descrição dos grupos */
+
 p, .card-text {
     color: #cbd5e1;
 }
 
+
 /* Links */
+
 a {
     color: #22d3ee;
 }
@@ -222,17 +300,44 @@ a {
         color: #8b5cf6;
     }
 
+
 /* Textos dos formulários */
+
 .form-label {
     color: #e2e8f0 !important;
 }
 
+
 /* Textos das páginas internas */
+
 .container {
     color: #e2e8f0;
 }
 
+
 /* Textos dentro dos cards */
+
 .card-body {
     color: #e2e8f0;
+}
+
+
+/* =========================
+   RESPONSIVIDADE DO LOGIN
+========================= */
+
+@media (max-width: 576px) {
+
+    .login-container {
+        padding: 25px;
+        border-radius: 16px;
+    }
+
+    .login-brand img {
+        width: 180px;
+    }
+
+    .login-container h2 {
+        font-size: 24px;
+    }
 }
